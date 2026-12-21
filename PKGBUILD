@@ -29,10 +29,10 @@ conflicts=('zapfast' 'zapfast-git' 'fastsapp' 'fastsapp-bin' 'fastsapp-git')
 replaces=('fastsapp-bin')
 options=('!debug' '!strip')
 source=(
-  "zapfast-v${pkgver}-x86_64-unknown-linux-gnu.tar.gz::https://github.com/crmne/zapfast/releases/download/v${pkgver}/zapfast-v${pkgver}-x86_64-unknown-linux-gnu.tar.gz"
+  "zapfast-v${pkgver}-x86_64-unknown-linux-gnu.tar.gz::https://github.com/crmne/zapfast/releases/download/v0.22.1/zapfast-v0.22.1-x86_64-unknown-linux-gnu.tar.gz"
 )
 sha256sums=(
-  'SKIP'
+  'e6558c913dd27ed021f257cb77a24ff3e2bf604cb420e60c02498926dae3009c'
 )
 
 package() {
