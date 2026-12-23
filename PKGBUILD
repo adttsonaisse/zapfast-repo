@@ -1,6 +1,6 @@
 # Maintainer: adttsonaisse <adttsonaisse@users.noreply.github.com>
 pkgname=zapfast-bin
-pkgver=0.22.1
+pkgver=0.22.2
 pkgrel=1
 pkgdesc='Fast native WhatsApp client built with Rust and egui'
 arch=('x86_64')
@@ -29,10 +29,10 @@ conflicts=('zapfast' 'zapfast-git' 'fastsapp' 'fastsapp-bin' 'fastsapp-git')
 replaces=('fastsapp-bin')
 options=('!debug' '!strip')
 source=(
-  "zapfast-v${pkgver}-x86_64-unknown-linux-gnu.tar.gz::https://github.com/crmne/zapfast/releases/download/v0.22.1/zapfast-v0.22.1-x86_64-unknown-linux-gnu.tar.gz"
+  "zapfast-v${pkgver}-x86_64-unknown-linux-gnu.tar.gz::https://github.com/crmne/zapfast/releases/download/v0.22.2/zapfast-v0.22.2-x86_64-unknown-linux-gnu.tar.gz"
 )
 sha256sums=(
-  'e6558c913dd27ed021f257cb77a24ff3e2bf604cb420e60c02498926dae3009c'
+  '183b5caadbf78bb883ef1d04383a4365fb991dcf29748a6b37cffd3c98fef740'
 )
 
 package() {
